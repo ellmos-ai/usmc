@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "USMC",
   "display_name": "USMC",
+  "description": "Stores facts, lessons, working notes and session handoffs in SQLite (Python package and CLI) with an empty runtime dependency list.",
+  "description_i18n": {"de": "Speichert Fakten, Lehren, Arbeitsnotizen und Sitzungsübergaben in SQLite (Python-Paket und Kommandozeile), ohne Pflicht-Abhängigkeiten.", "en": "Stores facts, lessons, working notes and session handoffs in SQLite (Python package and CLI) with an empty runtime dependency list."},
   "category": "memory",
   "kind": "library",
   "status": "active",
